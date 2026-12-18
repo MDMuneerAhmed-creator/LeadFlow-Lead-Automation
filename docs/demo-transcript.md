@@ -1,6 +1,6 @@
 # Demo transcript
 
-The screen recording uses synthetic narration generated from this script.
+The screen recording is silent. These notes provide a written walkthrough.
 
 ## Intro
 

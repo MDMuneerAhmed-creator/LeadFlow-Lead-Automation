@@ -88,7 +88,7 @@ OpenAI Codex assisted with implementation, documentation and the synthetic evalu
 
 ## Demo
 
-Run the dashboard above for the interactive walkthrough. The [screen recording](docs/demo.mp4) shows the four cases, with synthetic narration and [transcript](docs/demo-transcript.md). The recording uses the offline backend and simulated delivery.
+Run the dashboard above for the interactive walkthrough. The [screen recording](docs/demo.mp4) shows the four cases, without audio, with optional [walkthrough notes](docs/demo-transcript.md). The recording uses the offline backend and simulated delivery.
 
 ## Operational limits
 
