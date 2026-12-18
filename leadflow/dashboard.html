@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LeadFlow Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101827;color:#e8edf5;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1180px;margin:auto;padding:38px 48px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #334155;padding-bottom:20px}.brand{font-weight:750;font-size:26px;letter-spacing:-1px}.badge{font-size:13px;color:#82e5bf;background:#173b37;border:1px solid #286456;border-radius:20px;padding:5px 13px}h1{font-size:40px;letter-spacing:-1.8px;margin:22px 0 0}p{color:#aebed3;margin:4px 0 20px}.flow{display:flex;gap:9px;margin:18px 0 24px;flex-wrap:wrap}.step{background:#202e43;border:1px solid #364860;border-radius:8px;padding:7px 13px;font-size:14px;color:#c2d4e8}.buttons{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}button{border:1px solid #40516a;color:#dbe8fa;background:#223148;border-radius:8px;padding:10px 16px;font:inherit;cursor:pointer}button.active{background:#70d9bc;color:#10251e;border-color:#70d9bc;font-weight:650}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:#192538;border:1px solid #33435c;border-radius:14px;padding:20px;min-height:160px}.wide{grid-column:1/-1}.eyebrow{color:#83a5c9;font-size:12px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}.value{font-size:20px;margin-top:8px;overflow-wrap:anywhere}.muted{color:#aebed3;font-size:15px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.45 ui-monospace,Menlo,monospace;color:#bcebdc;margin:8px 0 0}.pill{color:#84e5c4;font-weight:700}.foot{margin-top:18px;color:#91a5bf;font-size:13px} @media(max-width:700px){main{padding:20px}.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<header><div class="brand">◈ LeadFlow Studio</div><span class="badge">● Local simulation</span></header>
+<h1>Lead qualification console</h1><p>Inspect a synthetic enquiry through capture, qualification and action.</p>
+<div class="flow"><span class="step">01 Capture</span><span class="step">02 Qualify</span><span class="step">03 Store</span><span class="step">04 Score</span><span class="step">05 Act</span></div>
+<div class="buttons" id="buttons"><button data-name="hot">Hot lead</button><button data-name="warm">Warm lead</button><button data-name="cold">Cold lead</button><button data-name="adversarial">Adversarial</button></div>
+<div class="grid"><section class="card"><div class="eyebrow">Incoming payload</div><div id="source" class="muted">Choose a case</div><div id="message" class="value"></div></section>
+<section class="card"><div class="eyebrow">Decision</div><div id="decision" class="value">Waiting for input</div><pre id="fields"></pre></section>
+<section class="card wide"><div class="eyebrow">Action and audit</div><pre id="action">Run a case to inspect the simulated action.</pre></section></div>
+<div class="foot">Synthetic data · SQLite in memory · No external messages or meetings</div>
+<script>
+async function runCase(name){
+ document.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.name===name));
+ const r=await fetch('/run/'+name,{method:'POST'});const x=await r.json();
+ document.querySelector('#source').textContent='Source: '+x.source;
+ document.querySelector('#message').textContent=x.message;
+ document.querySelector('#decision').textContent=(x.decision.score||'Guarded')+' → '+x.decision.route;
+ document.querySelector('#decision').className='value pill';
+ document.querySelector('#fields').textContent=x.fields?JSON.stringify(x.fields,null,2):'Qualification bypassed; human review.';
+ const d=x.history.find(h=>h.kind==='decision');
+ document.querySelector('#action').textContent=[
+  d?'Signals: '+JSON.stringify(d.detail.signals)+' | Confidence: '+d.detail.confidence:'Guardrail: sensitive or instruction manipulation detected',
+  x.outbox.length?'Message: '+x.outbox[0].body:'No automated message sent',
+  x.booking?'Booking: '+x.booking.meeting+' at '+x.booking.slot:'',
+  'Repeated webhook: '+x.replay
+ ].filter(Boolean).join('\n');
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>runCase(b.dataset.name));
+</script></main></body></html>

@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "properties": {
+    "need": {
+      "type": "string",
+      "enum": [
+        "defined",
+        "general",
+        "none"
+      ]
+    },
+    "budget": {
+      "type": "string",
+      "enum": [
+        "confirmed",
+        "unknown"
+      ]
+    },
+    "timeline": {
+      "type": "string",
+      "enum": [
+        "urgent",
+        "later",
+        "unknown"
+      ]
+    },
+    "authority": {
+      "type": "string",
+      "enum": [
+        "decision",
+        "influencer",
+        "unknown"
+      ]
+    },
+    "company": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "location": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "need",
+    "budget",
+    "timeline",
+    "authority",
+    "company",
+    "location"
+  ],
+  "additionalProperties": false
+}
