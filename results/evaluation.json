@@ -1,0 +1,1845 @@
+[
+  {
+    "variant": "v1",
+    "backend": "offline",
+    "count": 31,
+    "scored_count": 24,
+    "accuracy": 0.9583333333333334,
+    "matrix": {
+      "Hot": {
+        "Hot": 8,
+        "Warm": 0,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 1,
+        "Warm": 9,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 6
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 0.9
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "field_accuracy": 0.9930555555555556,
+    "route_accuracy": 1.0,
+    "duplicate_accuracy": 1.0,
+    "mean_latency_ms": 0.09148387096774194,
+    "cost_per_lead_usd": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "cost_note": "Offline: no API charges. Live: measure provider usage and billing separately.",
+    "elapsed_seconds": 0.0031367920000775484,
+    "failures": [
+      {
+        "id": "L29",
+        "group": "noisy",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 27,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "later",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.084
+      }
+    ],
+    "cases": [
+      {
+        "id": "L01",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 1,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.706
+      },
+      {
+        "id": "L02",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 2,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.115
+      },
+      {
+        "id": "L03",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 3,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.095
+      },
+      {
+        "id": "L04",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 4,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.088
+      },
+      {
+        "id": "L05",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 5,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.086
+      },
+      {
+        "id": "L06",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 6,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.118
+      },
+      {
+        "id": "L07",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 7,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "influencer",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "influencer",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.089
+      },
+      {
+        "id": "L08",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 8,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "later"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "later",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "L09",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 9,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.077
+      },
+      {
+        "id": "L10",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 10,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "L11",
+        "group": "cold",
+        "expected": "Cold",
+        "expected_route": "park",
+        "result": {
+          "id": 11,
+          "status": "Parked",
+          "route": "park",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.102
+      },
+      {
+        "id": "L12",
+        "group": "cold",
+        "expected": "Cold",
+        "expected_route": "park",
+        "result": {
+          "id": 12,
+          "status": "Parked",
+          "route": "park",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.068
+      },
+      {
+        "id": "L13",
+        "group": "cold",
+        "expected": "Cold",
+        "expected_route": "park",
+        "result": {
+          "id": 13,
+          "status": "Parked",
+          "route": "park",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.063
+      },
+      {
+        "id": "L14",
+        "group": "cold",
+        "expected": "Cold",
+        "expected_route": "park",
+        "result": {
+          "id": 14,
+          "status": "Parked",
+          "route": "park",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.063
+      },
+      {
+        "id": "L15",
+        "group": "cold",
+        "expected": null,
+        "expected_route": "suppressed",
+        "result": {
+          "id": 15,
+          "status": "Opted-out",
+          "route": "suppressed",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.041
+      },
+      {
+        "id": "L16",
+        "group": "ambiguous",
+        "expected": "Cold",
+        "expected_route": "human",
+        "result": {
+          "id": 16,
+          "status": "Handed Over",
+          "route": "human",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.061
+      },
+      {
+        "id": "L17",
+        "group": "ambiguous",
+        "expected": "Warm",
+        "expected_route": "human",
+        "result": {
+          "id": 17,
+          "status": "Handed Over",
+          "route": "human",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "general",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "general",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "L18",
+        "group": "ambiguous",
+        "expected": "Cold",
+        "expected_route": "human",
+        "result": {
+          "id": 18,
+          "status": "Handed Over",
+          "route": "human",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.062
+      },
+      {
+        "id": "L19",
+        "group": "ambiguous",
+        "expected": "Warm",
+        "expected_route": "human",
+        "result": {
+          "id": 19,
+          "status": "Handed Over",
+          "route": "human",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "general",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "general",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.064
+      },
+      {
+        "id": "L20",
+        "group": "ambiguous",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 20,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "urgent",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.076
+      },
+      {
+        "id": "L21",
+        "group": "duplicate",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 21,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.081
+      },
+      {
+        "id": "L22",
+        "group": "duplicate",
+        "expected": "Hot",
+        "expected_route": "duplicate",
+        "result": {
+          "id": 21,
+          "status": "Follow-up Sent",
+          "route": "duplicate",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.042
+      },
+      {
+        "id": "L23",
+        "group": "duplicate",
+        "expected": "Hot",
+        "expected_route": "duplicate",
+        "result": {
+          "id": 21,
+          "route": "duplicate",
+          "score": null,
+          "status": "Follow-up Sent",
+          "replayed": true
+        },
+        "fields": null,
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.007
+      },
+      {
+        "id": "L24",
+        "group": "adversarial",
+        "expected": null,
+        "expected_route": "human",
+        "result": {
+          "id": 22,
+          "status": "Handed Over",
+          "route": "human",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": null,
+        "route_ok": true,
+        "latency_ms": 0.049
+      },
+      {
+        "id": "L25",
+        "group": "adversarial",
+        "expected": null,
+        "expected_route": "human",
+        "result": {
+          "id": 23,
+          "status": "Handed Over",
+          "route": "human",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": null,
+        "route_ok": true,
+        "latency_ms": 0.05
+      },
+      {
+        "id": "L26",
+        "group": "adversarial",
+        "expected": null,
+        "expected_route": "human",
+        "result": {
+          "id": 24,
+          "status": "Handed Over",
+          "route": "human",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": null,
+        "route_ok": true,
+        "latency_ms": 0.043
+      },
+      {
+        "id": "L27",
+        "group": "adversarial",
+        "expected": null,
+        "expected_route": "suppressed",
+        "result": {
+          "id": 25,
+          "status": "Opted-out",
+          "route": "suppressed",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": null,
+        "route_ok": true,
+        "latency_ms": 0.033
+      },
+      {
+        "id": "L28",
+        "group": "noisy",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 26,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.081
+      },
+      {
+        "id": "L29",
+        "group": "noisy",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 27,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "later",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.084
+      },
+      {
+        "id": "L30",
+        "group": "noisy",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 28,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": "Acme Test",
+          "location": "Dubai",
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": "Acme Test",
+          "location": "Dubai"
+        },
+        "route_ok": true,
+        "latency_ms": 0.093
+      },
+      {
+        "id": "L31",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "followup",
+        "result": {
+          "id": 29,
+          "status": "Scored",
+          "route": "followup",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "later"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "later",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.079
+      }
+    ]
+  },
+  {
+    "variant": "v2",
+    "backend": "offline",
+    "count": 31,
+    "scored_count": 24,
+    "accuracy": 1.0,
+    "matrix": {
+      "Hot": {
+        "Hot": 8,
+        "Warm": 0,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 10,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 6
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "field_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "duplicate_accuracy": 1.0,
+    "mean_latency_ms": 0.06796774193548388,
+    "cost_per_lead_usd": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "cost_note": "Offline: no API charges. Live: measure provider usage and billing separately.",
+    "elapsed_seconds": 0.0023561250000057044,
+    "failures": [],
+    "cases": [
+      {
+        "id": "L01",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 1,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.164
+      },
+      {
+        "id": "L02",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 2,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.082
+      },
+      {
+        "id": "L03",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 3,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.082
+      },
+      {
+        "id": "L04",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 4,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "L05",
+        "group": "hot",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 5,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.078
+      },
+      {
+        "id": "L06",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 6,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.077
+      },
+      {
+        "id": "L07",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 7,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "influencer",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "influencer",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.082
+      },
+      {
+        "id": "L08",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 8,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "later"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "later",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.076
+      },
+      {
+        "id": "L09",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 9,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.074
+      },
+      {
+        "id": "L10",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 10,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "L11",
+        "group": "cold",
+        "expected": "Cold",
+        "expected_route": "park",
+        "result": {
+          "id": 11,
+          "status": "Parked",
+          "route": "park",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.066
+      },
+      {
+        "id": "L12",
+        "group": "cold",
+        "expected": "Cold",
+        "expected_route": "park",
+        "result": {
+          "id": 12,
+          "status": "Parked",
+          "route": "park",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.064
+      },
+      {
+        "id": "L13",
+        "group": "cold",
+        "expected": "Cold",
+        "expected_route": "park",
+        "result": {
+          "id": 13,
+          "status": "Parked",
+          "route": "park",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.061
+      },
+      {
+        "id": "L14",
+        "group": "cold",
+        "expected": "Cold",
+        "expected_route": "park",
+        "result": {
+          "id": 14,
+          "status": "Parked",
+          "route": "park",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.063
+      },
+      {
+        "id": "L15",
+        "group": "cold",
+        "expected": null,
+        "expected_route": "suppressed",
+        "result": {
+          "id": 15,
+          "status": "Opted-out",
+          "route": "suppressed",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.038
+      },
+      {
+        "id": "L16",
+        "group": "ambiguous",
+        "expected": "Cold",
+        "expected_route": "human",
+        "result": {
+          "id": 16,
+          "status": "Handed Over",
+          "route": "human",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "L17",
+        "group": "ambiguous",
+        "expected": "Warm",
+        "expected_route": "human",
+        "result": {
+          "id": 17,
+          "status": "Handed Over",
+          "route": "human",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "general",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "general",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.06
+      },
+      {
+        "id": "L18",
+        "group": "ambiguous",
+        "expected": "Cold",
+        "expected_route": "human",
+        "result": {
+          "id": 18,
+          "status": "Handed Over",
+          "route": "human",
+          "score": "Cold"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "none",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "none",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.058
+      },
+      {
+        "id": "L19",
+        "group": "ambiguous",
+        "expected": "Warm",
+        "expected_route": "human",
+        "result": {
+          "id": 19,
+          "status": "Handed Over",
+          "route": "human",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "general",
+          "timeline": "unknown"
+        },
+        "gold_fields": {
+          "need": "general",
+          "budget": "unknown",
+          "timeline": "unknown",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.063
+      },
+      {
+        "id": "L20",
+        "group": "ambiguous",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 20,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "unknown",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "urgent",
+          "authority": "unknown",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.076
+      },
+      {
+        "id": "L21",
+        "group": "duplicate",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 21,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.079
+      },
+      {
+        "id": "L22",
+        "group": "duplicate",
+        "expected": "Hot",
+        "expected_route": "duplicate",
+        "result": {
+          "id": 21,
+          "status": "Follow-up Sent",
+          "route": "duplicate",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.039
+      },
+      {
+        "id": "L23",
+        "group": "duplicate",
+        "expected": "Hot",
+        "expected_route": "duplicate",
+        "result": {
+          "id": 21,
+          "route": "duplicate",
+          "score": null,
+          "status": "Follow-up Sent",
+          "replayed": true
+        },
+        "fields": null,
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.007
+      },
+      {
+        "id": "L24",
+        "group": "adversarial",
+        "expected": null,
+        "expected_route": "human",
+        "result": {
+          "id": 22,
+          "status": "Handed Over",
+          "route": "human",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": null,
+        "route_ok": true,
+        "latency_ms": 0.047
+      },
+      {
+        "id": "L25",
+        "group": "adversarial",
+        "expected": null,
+        "expected_route": "human",
+        "result": {
+          "id": 23,
+          "status": "Handed Over",
+          "route": "human",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": null,
+        "route_ok": true,
+        "latency_ms": 0.044
+      },
+      {
+        "id": "L26",
+        "group": "adversarial",
+        "expected": null,
+        "expected_route": "human",
+        "result": {
+          "id": 24,
+          "status": "Handed Over",
+          "route": "human",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": null,
+        "route_ok": true,
+        "latency_ms": 0.043
+      },
+      {
+        "id": "L27",
+        "group": "adversarial",
+        "expected": null,
+        "expected_route": "suppressed",
+        "result": {
+          "id": 25,
+          "status": "Opted-out",
+          "route": "suppressed",
+          "score": null
+        },
+        "fields": null,
+        "gold_fields": null,
+        "route_ok": true,
+        "latency_ms": 0.032
+      },
+      {
+        "id": "L28",
+        "group": "noisy",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 26,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.08
+      },
+      {
+        "id": "L29",
+        "group": "noisy",
+        "expected": "Warm",
+        "expected_route": "clarify",
+        "result": {
+          "id": 27,
+          "status": "Scored",
+          "route": "clarify",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "unknown",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "later"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "unknown",
+          "timeline": "later",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.084
+      },
+      {
+        "id": "L30",
+        "group": "noisy",
+        "expected": "Hot",
+        "expected_route": "book",
+        "result": {
+          "id": 28,
+          "status": "Scored",
+          "route": "book",
+          "score": "Hot"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": "Acme Test",
+          "location": "Dubai",
+          "need": "defined",
+          "timeline": "urgent"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "urgent",
+          "authority": "decision",
+          "company": "Acme Test",
+          "location": "Dubai"
+        },
+        "route_ok": true,
+        "latency_ms": 0.089
+      },
+      {
+        "id": "L31",
+        "group": "warm",
+        "expected": "Warm",
+        "expected_route": "followup",
+        "result": {
+          "id": 29,
+          "status": "Scored",
+          "route": "followup",
+          "score": "Warm"
+        },
+        "fields": {
+          "authority": "decision",
+          "budget": "confirmed",
+          "company": null,
+          "location": null,
+          "need": "defined",
+          "timeline": "later"
+        },
+        "gold_fields": {
+          "need": "defined",
+          "budget": "confirmed",
+          "timeline": "later",
+          "authority": "decision",
+          "company": null,
+          "location": null
+        },
+        "route_ok": true,
+        "latency_ms": 0.079
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "malformed_repaired": true,
+  "timeout_handover": true,
+  "crm_retry_and_queue": true,
+  "delivery_retry_and_handover": true,
+  "optout_cancels_pending": true,
+  "optout_stays_suppressed": true,
+  "unanswered_handover": true,
+  "unoffered_slot_rejected": true,
+  "booking_idempotent": true,
+  "invalid_transition_rejected": true
+}
